@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
 
 <!-- Header Wave Banner -->
@@ -46,6 +47,7 @@ Especialista en **redes, infraestructura y desarrollo de software** enfocado en 
 
 ### Stack Tecnológico
 
+<!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -69,6 +71,7 @@ Especialista en **redes, infraestructura y desarrollo de software** enfocado en 
 
 ### Estadísticas & Actividad en GitHub
 
+<!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
 
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=A-Graterol&show_icons=true&theme=shadow_blue&bg_color=050914&border_color=1e3a8a&title_color=38bdf8&icon_color=22d3ee&text_color=cbd5e1&hide_border=false" alt="GitHub Stats" />
